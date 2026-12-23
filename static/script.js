@@ -237,8 +237,24 @@ form.addEventListener("submit", async e => {
 
   try {
     const response = await fetch("/convert", { method: "POST", body: data });
-    const json = await response.json();
-    if (!response.ok) throw new Error(json.error);
+    const raw = await response.text();
+    let json = null;
+    try {
+      json = raw ? JSON.parse(raw) : null;
+    } catch {
+      json = null;
+    }
+    if (!response.ok) {
+      throw new Error(
+        (json && json.error) ||
+        ([502, 503, 504].includes(response.status)
+          ? "Server timeout ya memory limit hit ho gayi. Chhota video (5–10s) ya chhota file size try karo."
+          : `Server error (${response.status}). Dobara try karo.`)
+      );
+    }
+    if (!json || !json.url) {
+      throw new Error("Server se empty response aaya. Chhota video try karo.");
+    }
 
     resultBadge.textContent = isColor ? "COLOR" : "B&W";
     resultBadge.classList.toggle("is-color", isColor);

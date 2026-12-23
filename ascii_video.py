@@ -3,6 +3,7 @@ Install:  pip install opencv-python pillow numpy imageio-ffmpeg
 Run:      python ascii_video.py [--color] input.mp4 output.mp4
           python ascii_video.py [--color] input.jpg output.png
 """
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -14,7 +15,8 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 CHARS = " .,:;i1tfLCG08@"   # video ramp (dark -> bright)
 PORTRAIT_CHARS = " .:-=+*#%@"  # crisp high-clarity portrait ramp
-COLUMNS = 140              # default video width (more = more detail, slower)
+DEFAULT_VIDEO_COLS = "96" if os.environ.get("RENDER") else "140"
+COLUMNS = max(60, min(220, int(os.environ.get("ASCII_COLUMNS", DEFAULT_VIDEO_COLS))))  # more = sharper, slower
 IMAGE_COLUMNS = 200        # default portrait image width
 IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp"}
 
@@ -123,23 +125,35 @@ def main(src, out, color=False, columns=COLUMNS):
         [imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error",
          "-f", "rawvideo", "-pix_fmt", pix_fmt, "-s", f"{size[0]}x{size[1]}",
          "-r", str(fps), "-i", "-", "-i", src,
-         "-map", "0:v", "-map", "1:a?", "-c:v", "libx264", "-crf", "30",
-         "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", out],
+         "-map", "0:v", "-map", "1:a?", "-c:v", "libx264",
+         "-preset", "ultrafast", "-tune", "zerolatency", "-threads", "1",
+         "-crf", "28", "-pix_fmt", "yuv420p", "-c:a", "aac",
+         "-movflags", "+faststart", "-shortest", out],
         stdin=subprocess.PIPE)
 
     count = 0
-    while True:
-        ok, frame = video.read()
-        if not ok:
-            break
-        art, _ = frame_to_ascii(frame, columns, rows, tiles, cw, ch, clahe, color=color)
-        ffmpeg.stdin.write(art[:size[1], :size[0]].tobytes())
-        count += 1
-        if count % 100 == 0:
-            print(f"{count} frames done")
+    try:
+        while True:
+            ok, frame = video.read()
+            if not ok:
+                break
+            art, _ = frame_to_ascii(frame, columns, rows, tiles, cw, ch, clahe, color=color)
+            ffmpeg.stdin.write(art[:size[1], :size[0]].tobytes())
+            count += 1
+            if count % 100 == 0:
+                print(f"{count} frames done")
+    except Exception:
+        ffmpeg.kill()
+        ffmpeg.wait()
+        raise
+    finally:
+        video.release()
+        if ffmpeg.stdin and not ffmpeg.stdin.closed:
+            try:
+                ffmpeg.stdin.close()
+            except OSError:
+                pass
 
-    video.release()
-    ffmpeg.stdin.close()
     if ffmpeg.wait() != 0:
         raise RuntimeError("Video ban nahi paya")
     print(f"Saved {out} ({count} frames)")
