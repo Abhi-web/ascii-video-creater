@@ -1,213 +1,356 @@
-# ASCII_Video — ASCII Art Video Maker
 
-Turn any short video into a stunning **Black & White** or **Color** ASCII art video directly in your browser — with **original audio preserved** and a modern dark neon UI.
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,50:00C9FF,100:8A2BE2&height=220&section=header&text=ASCII%20VIDEO&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Turn%20Videos%20Into%20Living%20ASCII%20Art&descAlignY=60&animation=fadeIn" width="100%" />
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F5A0&center=true&vCenter=true&width=650&lines=Transform+Videos+Into+ASCII+Art;Black+%26+White+%7C+Full+Color;Original+Audio+Preserved;Powered+By+Python+%26+FFmpeg" />
+
+<br/>
+
+<a href="https://github.com/Abhi-web/ascii-video-creater">
+<img src="https://img.shields.io/github/stars/Abhi-web/ascii-video-creater?style=for-the-badge&color=00F5A0&labelColor=101010" />
+</a>
+<a href="https://github.com/Abhi-web/ascii-video-creater">
+<img src="https://img.shields.io/github/forks/Abhi-web/ascii-video-creater?style=for-the-badge&color=8A2BE2&labelColor=101010" />
+</a>
+<a href="https://github.com/Abhi-web/ascii-video-creater">
+<img src="https://img.shields.io/github/license/Abhi-web/ascii-video-creater?style=for-the-badge&color=00C9FF&labelColor=101010" />
+</a>
+
+<br/><br/>
+
+**A powerful browser-based ASCII video converter.**
+
+Convert ordinary videos into beautiful animated ASCII art in
+**Black & White or Full Color**, while preserving original audio.
+
+<br/>
+
+[🚀 Explore Repository](https://github.com/Abhi-web/ascii-video-creater) 
+&nbsp; • &nbsp;
+[🐛 Report Bug](https://github.com/Abhi-web/ascii-video-creater/issues)
+
+</div>
 
 ---
 
-## Features
+## ✨ What is ASCII Video?
 
-- **Two Output Modes**
-  - **Black & White** — Classic crisp monochrome ASCII rendering.
-  - **Color** — Colors every ASCII character using the original video frame's RGB/BGR values.
-- **Original Audio Preserved** — Automatically keeps the source audio track (AAC) when present.
-- **Modern Neon UI** — Glassmorphic green-to-purple gradient-border card over custom anime neon artwork (`static/bg.jpg`), responsive across desktop and mobile.
-- **Drag & Drop + Live Preview** — Preview the selected video thumbnail, file size, and duration before converting (with instant warning if the clip exceeds 30 seconds).
-- **Real-Time Processing Feedback** — Button spinner, live elapsed timer, and animated progress bar during conversion.
-- **Auto Cleanup** — Uploaded source files are deleted immediately after processing; converted outputs older than 1 hour are automatically removed.
-- **CLI Support** — Convert videos directly from the terminal with `ascii_video.py`.
+ASCII Video transforms your regular video frames into artistic text-based visuals.
 
----
+Every frame is recreated using carefully selected ASCII characters based on pixel brightness and original RGB colors.
 
-## Tech Stack
+The result? A unique retro-terminal-inspired video experience.
 
-| Layer | Technology |
-|---|---|
-| Backend | Python 3, Flask |
-| Video Processing | OpenCV (`opencv-python`), NumPy |
-| Glyph Rendering | Pillow (`PIL`) |
-| Video/Audio Encoding | FFmpeg via `imageio-ffmpeg` (`libx264` + `aac`) |
-| Frontend | HTML5, CSS3, Vanilla JavaScript |
+<div align="center">
+
+| ⚫ Black & White | 🌈 Full Color |
+|:---:|:---:|
+| Classic monochrome ASCII | RGB colored characters |
+| Sharp text-based visuals | Original frame colors |
+
+</div>
 
 ---
 
-## Project Structure
+## 🎬 Preview
+
+<div align="center">
+
+<!-- Replace these with your actual project screenshots/GIFs -->
+
+<img src="static/demo.gif" width="90%" alt="ASCII Video Demo" />
+
+**From normal video to ASCII art — instantly!**
+
+</div>
+
+---
+
+## 🚀 Features
+
+<table>
+<tr>
+<td width="50%">
+
+### 🎨 Dual Rendering Modes
+- Black & White ASCII
+- Full RGB Color ASCII
+- Custom character mapping
+- Adjustable character width
+
+</td>
+<td width="50%">
+
+### 🎵 Original Audio
+- Preserves original audio
+- AAC audio encoding
+- H.264 MP4 output
+- Synchronized video output
+
+</td>
+</tr>
+<tr>
+<td>
+
+### ⚡ Live Processing
+- Real-time progress feedback
+- Animated loading spinner
+- Elapsed time counter
+- Video preview before conversion
+
+</td>
+<td>
+
+### 💎 Modern Interface
+- Neon gradient UI
+- Glassmorphism effects
+- Responsive design
+- Drag & Drop upload
+
+</td>
+</tr>
+<tr>
+<td>
+
+### 🔒 Privacy First
+- Temporary local storage
+- Automatic source cleanup
+- Output expiration
+- No external cloud storage
+
+</td>
+<td>
+
+### 💻 CLI Support
+- Terminal-based conversion
+- Python-powered processing
+- Configurable parameters
+- Reusable conversion engine
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,flask,opencv,html,css,js&theme=dark" />
+
+<br/><br/>
+
+| Technology | Purpose |
+|:---|:---|
+| Python 3 | Core processing |
+| Flask | Backend API |
+| OpenCV | Video frame processing |
+| NumPy | Vectorized operations |
+| Pillow | ASCII glyph rendering |
+| FFmpeg | Video and audio encoding |
+| HTML5 / CSS3 | Frontend interface |
+| JavaScript | Interactive UI |
+
+</div>
+
+---
+
+## ⚙️ How It Works
+
+<div align="center">
+
+```mermaid
+flowchart TD
+    A["📁 Upload Video"] --> B["🎞️ Extract Frames"]
+    B --> C["🖼️ Resize & Enhance"]
+    C --> D["🔠 Map Pixels to ASCII"]
+    D --> E{"Select Mode"}
+    E --> F["⚫ Black & White"]
+    E --> G["🌈 Full Color"]
+    F --> H["🎬 FFmpeg Encoding"]
+    G --> H
+    H --> I["🎵 Merge Original Audio"]
+    I --> J["📥 Download ASCII MP4"]
+```
+
+</div>
+
+---
+
+## 📦 Project Structure
 
 ```text
 ascii-video-creater/
-├── app.py                  # Flask server (upload, validation, conversion, cleanup)
-├── ascii_video.py          # Core ASCII video converter (also usable via CLI)
-├── requirements.txt        # Python dependencies
-├── .gitignore              # Excludes uploads/, outputs/, __pycache__/, etc.
+│
+├── app.py
+├── ascii_video.py
+├── requirements.txt
+├── .gitignore
+│
 ├── templates/
-│   └── index.html          # Main web UI page
+│   └── index.html
+│
 ├── static/
-│   ├── style.css           # Neon glassmorphic styling & responsive layout
-│   ├── script.js           # Drag-and-drop, preview, timer, fetch & download logic
-│   └── bg.jpg              # Background artwork
-├── uploads/                # Temporary uploaded videos (auto-created, deleted after use)
-└── outputs/                # Generated ASCII MP4 files (auto-created, cleaned after 1 hr)
+│   ├── style.css
+│   ├── script.js
+│   ├── bg.jpg
+│   └── demo.gif
+│
+├── uploads/
+└── outputs/
 ```
 
 ---
 
-## Limits & Supported Formats
+## 💻 Installation & Setup
 
-| Setting | Value |
-|---|---|
-| Supported formats | `.mp4`, `.mov`, `.avi`, `.mkv`, `.webm` |
-| Max video duration | `30` seconds |
-| Max upload size | `50 MB` |
-| Output format | H.264 MP4 (`yuv420p`) + AAC audio |
-| Character width | `140` columns (configurable in `ascii_video.py`) |
-| Character ramp | `" .,:;i1tfLCG08@"` (dark → bright) |
+### 1. Clone Repository
 
----
-
-## Local Setup & Run
-
-### 1. Clone the repository
 ```bash
 git clone https://github.com/Abhi-web/ascii-video-creater.git
+
 cd ascii-video-creater
 ```
 
-### 2. Create a virtual environment (recommended)
+### 2. Create Virtual Environment
+
 ```bash
 python -m venv venv
+```
 
-# Windows (PowerShell)
-.\venv\Scripts\Activate.ps1
+**Windows:**
 
-# macOS / Linux
+```powershell
+venv\Scripts\Activate.ps1
+```
+
+**Linux / macOS:**
+
+```bash
 source venv/bin/activate
 ```
 
-### 3. Install dependencies
+### 3. Install Dependencies
+
 ```bash
 pip install -r requirements.txt
 ```
 
-> **Note:** On Windows, make sure Python is installed with **"Add Python to PATH"** checked. `imageio-ffmpeg` bundles an FFmpeg binary automatically, so no separate FFmpeg install is required.
+### 4. Start Application
 
-### 4. Start the server
 ```bash
 python app.py
 ```
 
-### 5. Open in your browser
+### 5. Open Browser
+
 ```text
 http://127.0.0.1:5000
 ```
 
-1. Drop or select a video file (max 30s / 50 MB).
-2. Choose **Black & White** or **Color**.
-3. Click **Convert to ASCII**.
-4. Preview the result and click **Download video** (`ascii_bw_video.mp4` or `ascii_color_video.mp4`).
+---
 
-Press `Ctrl + C` in the terminal to stop the server.
+## 🎮 How to Use
+
+1. Upload or drag and drop your video.
+2. Preview the selected video.
+3. Select Black & White or Color mode.
+4. Click **Convert to ASCII**.
+5. Wait for the conversion to finish.
+6. Preview and download your ASCII video.
 
 ---
 
-## CLI Usage (Without Web UI)
+## 📏 Supported Formats & Limits
 
-You can run the converter directly from the command line:
+| Configuration | Supported Value |
+|---|---|
+| MP4 | ✅ |
+| MOV | ✅ |
+| AVI | ✅ |
+| MKV | ✅ |
+| WEBM | ✅ |
+| Maximum duration | 30 seconds |
+| Maximum upload size | 50 MB |
+| Output video | H.264 MP4 |
+| Audio | AAC |
+| Character width | 140 columns |
+
+---
+
+## 🖥️ CLI Usage
+
+Convert videos directly from your terminal.
+
+**Black & White:**
 
 ```bash
-# Black & White ASCII video
 python ascii_video.py input.mp4 output_bw.mp4
+```
 
-# Color ASCII video
+**Full Color:**
+
+```bash
 python ascii_video.py --color input.mp4 output_color.mp4
 ```
 
 ---
 
-## API Reference
+## 🔐 Privacy & Storage
 
-### `GET /`
-Serves the main web application (`templates/index.html`).
+- No database required.
+- No external cloud storage.
+- Uploaded source videos are deleted after processing.
+- Converted videos are automatically cleaned up after one hour when a conversion request triggers cleanup.
+- Temporary directories are excluded from Git.
 
-### `POST /convert`
-Converts an uploaded video into an ASCII art MP4.
+---
 
-- **Content-Type:** `multipart/form-data`
-- **Form Fields:**
-  - `video` *(required)* — video file (`.mp4`, `.mov`, `.avi`, `.mkv`, `.webm`, max 50 MB, max 30s)
-  - `mode` *(optional)* — `"bw"` or `"color"` (defaults to `"bw"`)
+## 🌐 Deployment
 
-**Success Response (`200 OK`):**
-```json
-{
-  "url": "/outputs/<job_id>.mp4"
-}
+This project requires a Python-compatible server.
+
+Recommended platforms:
+
+- Render
+- Railway
+- Hugging Face Spaces
+- VPS
+
+For production, use Gunicorn instead of Flask's development server.
+
+```bash
+pip install gunicorn
+
+gunicorn -w 2 --timeout 180 app:app
 ```
 
-**Error Responses:**
-- `400 Bad Request` — missing file, unsupported format, unreadable video, or duration over 30 seconds
-- `413 Payload Too Large` — file exceeds 50 MB
-- `500 Internal Server Error` — conversion failure
-
-### `GET /outputs/<name>`
-Serves a generated `.mp4` file from the `outputs/` directory.
-
 ---
 
-## How It Works
+## 👨‍💻 Author
 
-1. **Font & Tile Caching** — Loads a monospace font (`consolab.ttf`, `consola.ttf`, `DejaVuSansMono-Bold.ttf`, `Menlo.ttc`, or Pillow's default font) and pre-renders every character in `CHARS` once as a grayscale NumPy tile for fast frame generation.
-2. **Contrast Enhancement** — Each frame is converted to grayscale, resized to `140 × rows`, and enhanced with CLAHE (`clipLimit=2.0`, `tileGridSize=(8, 8)`) so details stay sharp.
-3. **ASCII Frame Assembly** — Pixel brightness selects the character tile index; NumPy reshapes all tiles into a full frame in a single vectorized pass.
-4. **Colorization (Color Mode)** — Resizes the original BGR frame to the character grid, repeats each pixel color across its glyph cell, and multiplies it by the glyph mask (`uint16 // 255`).
-5. **FFmpeg Piping** — Raw frames (`gray` or `bgr24`) are streamed straight into FFmpeg via `stdin` and muxed with the original audio track (`-map 1:a?`, `-c:v libx264`, `-crf 30`, `-pix_fmt yuv420p`, `-c:a aac`, `-shortest`).
+<div align="center">
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3" width="100%"/>
 
-## Storage & Privacy
+### Abhishek Kushwaha
 
-- **Local temporary storage only:** No database or external cloud storage is used.
-- **`uploads/`** — Source video is deleted immediately in a `finally` block once conversion finishes or fails.
-- **`outputs/`** — Converted MP4 files stay on the server disk temporarily and any file older than **1 hour (3600s)** is automatically deleted when the next conversion request arrives.
-- Both `uploads/` and `outputs/` are excluded from Git via `.gitignore`.
+**Python Developer | Web Developer | Creative Builder**
 
----
+Building creative tools with Python and modern web technologies.
 
-## Customization
+<a href="https://github.com/Abhi-web">
+<img src="https://img.shields.io/badge/GitHub-Abhi--web-181717?style=for-the-badge&logo=github" />
+</a>
 
-Edit constants at the top of `ascii_video.py` and `app.py`:
+<br/><br/>
 
-| File | Constant | Default | Description |
-|---|---|---|---|
-| `ascii_video.py` | `COLUMNS` | `140` | ASCII grid width (higher = sharper, slower) |
-| `ascii_video.py` | `CHARS` | `" .,:;i1tfLCG08@"` | Character ramp from dark to bright |
-| `ascii_video.py` | `load_font(size=12)` | `12` | Monospace glyph pixel size |
-| `app.py` | `MAX_SECONDS` | `30` | Maximum allowed video length |
-| `app.py` | `MAX_CONTENT_LENGTH` | `50 * 1024 * 1024` | Maximum upload file size (50 MB) |
-| `app.py` | `ALLOWED` | `.mp4 .mov .avi .mkv .webm` | Allowed file extensions |
+**⭐ If you like this project, don't forget to give it a star!**
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,50:00C9FF,100:8A2BE2&height=120&section=footer" width="100%"/>
 
-## Deployment Notes
-
-- This project uses OpenCV + FFmpeg, so it requires a Python server environment (**Render**, **Railway**, **Hugging Face Spaces**, or a **VPS**) rather than static/serverless platforms like Vercel or Netlify.
-- For production, run with a WSGI server such as **Gunicorn** instead of Flask's development server:
-  ```bash
-  pip install gunicorn
-  gunicorn -w 2 --timeout 180 app:app
-  ```
-- On free ephemeral cloud tiers, files in `outputs/` are cleared when the container restarts. For persistent storage or scaling across multiple servers, upload converted outputs to cloud object storage (e.g., **Cloudflare R2**, **AWS S3**, **Backblaze B2**, or **Supabase Storage**).
-- For high concurrent traffic, add a background task queue (e.g., **Celery** or **RQ** with Redis) so simultaneous video conversions do not overload CPU/RAM.
-
----
-
-## Troubleshooting
-
-- **Conversion feels slow:** Lower `COLUMNS` in `ascii_video.py` (for example from `140` to `100`) or use shorter clips.
-- **`DejaVuSansMono` / font fallback on Linux:** Install `fonts-dejavu-core` (`sudo apt install fonts-dejavu-core`) for crisp monospace rendering on Linux servers.
-- **Browser shows old UI after updating:** Do a hard refresh (`Ctrl + F5` on Windows, `Cmd + Shift + R` on macOS).
-- **Large files rejected (`413`):** Keep uploads under `50 MB` or raise `MAX_CONTENT_LENGTH` in `app.py`.
-
----
-
-## Author
-
-Made with care by **Abhishek Kushwaha** — [GitHub](https://github.com/Abhi-web)
+</div>
