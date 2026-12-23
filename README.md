@@ -1,100 +1,90 @@
-
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,50:00C9FF,100:8A2BE2&height=220&section=header&text=ASCII%20VIDEO&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Turn%20Videos%20%26%20Photos%20Into%20Living%20ASCII%20Art&descAlignY=60&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,40:00C9FF,100:8A2BE2&height=230&section=header&text=ASCII%20VIDEO&fontSize=68&fontColor=ffffff&fontAlignY=38&desc=VIDEO%20%26%20IMAGE%20TO%20ASCII%20ART&descAlignY=60&animation=fadeIn" width="100%" alt="ASCII Video Animated Header"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F5A0&center=true&vCenter=true&width=750&lines=Transform+Videos+%26+Photos+Into+ASCII+Art;HD+ASCII+Portrait+Generator+(PNG+%2B+TXT);Black+%26+White+%7C+Full+Color;Original+Audio+Preserved;Powered+By+Python+%26+FFmpeg" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2200&pause=800&color=00F5A0&center=true&vCenter=true&width=750&height=75&lines=VIDEO+%E2%86%92+ASCII+ART;IMAGE+%E2%86%92+ASCII+PORTRAIT;BLACK+%26+WHITE+%E2%9A%AB;FULL+COLOR+%F0%9F%8C%88;TRANSFORM+PIXELS+INTO+CHARACTERS" alt="Animated Typing Text"/>
 
 <br/><br/>
 
 <a href="https://ascii-video-creater.onrender.com">
-<img src="https://img.shields.io/badge/🚀_LIVE_DEMO-TRY_NOW-00F5A0?style=for-the-badge&labelColor=101010" />
+<img src="https://img.shields.io/badge/%F0%9F%9A%80_LIVE_DEMO-OPEN_APPLICATION-00F5A0?style=for-the-badge&labelColor=101010" alt="Launch Live Demo"/>
 </a>
 
 <a href="https://github.com/Abhi-web/ascii-video-creater">
-<img src="https://img.shields.io/badge/GITHUB-VIEW_SOURCE-8A2BE2?style=for-the-badge&logo=github&labelColor=101010" />
+<img src="https://img.shields.io/badge/%E2%98%85_GITHUB-VIEW_SOURCE-8A2BE2?style=for-the-badge&logo=github&labelColor=101010" alt="GitHub Source"/>
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/Abhi-web/ascii-video-creater">
-<img src="https://img.shields.io/github/stars/Abhi-web/ascii-video-creater?style=for-the-badge&color=00F5A0&labelColor=101010" />
+<img src="https://img.shields.io/github/stars/Abhi-web/ascii-video-creater?style=for-the-badge&color=00F5A0&labelColor=101010" alt="Stars"/>
 </a>
+
 <a href="https://github.com/Abhi-web/ascii-video-creater">
-<img src="https://img.shields.io/github/forks/Abhi-web/ascii-video-creater?style=for-the-badge&color=8A2BE2&labelColor=101010" />
+<img src="https://img.shields.io/github/forks/Abhi-web/ascii-video-creater?style=for-the-badge&color=8A2BE2&labelColor=101010" alt="Forks"/>
 </a>
-<a href="https://img.shields.io/github/license/Abhi-web/ascii-video-creater">
-<img src="https://img.shields.io/github/license/Abhi-web/ascii-video-creater?style=for-the-badge&color=00C9FF&labelColor=101010" />
+
+<a href="https://github.com/Abhi-web/ascii-video-creater">
+<img src="https://img.shields.io/github/license/Abhi-web/ascii-video-creater?style=for-the-badge&color=00C9FF&labelColor=101010" alt="License"/>
 </a>
 
 <br/><br/>
 
-### 🌐 LIVE APPLICATION
+### 🌐 EXPERIENCE THE LIVE APPLICATION
 
-<a href="https://ascii-video-creater.onrender.com">
-<strong>https://ascii-video-creater.onrender.com</strong>
-</a>
+# [🚀 LAUNCH ASCII VIDEO](https://ascii-video-creater.onrender.com)
 
-<br/>
+**A creative browser-based ASCII Video & Image Portrait Generator.**
 
-**A powerful browser-based ASCII video & image portrait converter.**
-
-Convert ordinary videos and photos into crisp, high-clarity ASCII art in
-**Black & White or Full Color**, with original audio preserved for videos and downloadable **PNG + TXT** for portraits.
+Convert ordinary videos and photos into stunning ASCII artwork in **Black & White or Full Color**, with original audio preserved for videos and downloadable PNG + TXT for portraits.
 
 <br/>
 
-[🚀 Launch Application](https://ascii-video-creater.onrender.com)
-&nbsp; • &nbsp;
-[📂 Explore Repository](https://github.com/Abhi-web/ascii-video-creater)
-&nbsp; • &nbsp;
-[🐛 Report Bug](https://github.com/Abhi-web/ascii-video-creater/issues)
+[🌐 Live Demo](https://ascii-video-creater.onrender.com) • [📂 Source Code](https://github.com/Abhi-web/ascii-video-creater) • [🐛 Report Bug](https://github.com/Abhi-web/ascii-video-creater/issues)
 
 </div>
 
 ---
 
-## ✨ What is ASCII Video?
+## ✨ ABOUT THE PROJECT
 
-ASCII Video transforms your regular videos and images into artistic text-based visuals.
+ASCII Video is a Python-powered creative application that transforms ordinary videos and photographs into text-based ASCII artwork.
 
-Every frame or image is recreated using carefully selected ASCII characters based on pixel brightness and original RGB colors.
+It analyzes image brightness, pixel intensity and RGB color information to recreate visual content using carefully selected ASCII characters.
 
-The result? A unique retro-terminal-inspired visual experience.
+**Turn pixels into characters. Turn ordinary media into art.**
 
 <div align="center">
 
-| ⚫ Black & White | 🌈 Full Color |
+| ⚫ BLACK & WHITE | 🌈 FULL COLOR |
 |:---:|:---:|
-| Classic monochrome ASCII | RGB colored characters |
-| Sharp text-based visuals | Original frame colors |
-
-<br/>
-
-**One tool. Two creative experiences.**
+| Classic monochrome ASCII | RGB character rendering |
+| Retro terminal visuals | Original image colors |
+| Sharp text-based output | Vibrant color artwork |
 
 </div>
 
 ---
 
-## 🎬 Project Preview
+## 🎬 PROJECT SHOWCASE
 
 <div align="center">
 
-<!-- Replace with your actual demo GIF -->
+<img src="static/bg.jpg" width="90%" alt="ASCII Video Project Background"/>
 
-<img src="static/demo.gif" width="95%" alt="ASCII Video and Image Converter Demo"/>
+<br/><br/>
 
-**From ordinary media to extraordinary ASCII art!**
+**VIDEO → ASCII → ARTWORK**
 
 </div>
 
+> Add your actual conversion GIF or screenshots here to showcase the working application.
+
 ---
 
-## 🚀 Features
+## 🚀 FEATURES
 
 <table>
 <tr>
@@ -112,7 +102,7 @@ The result? A unique retro-terminal-inspired visual experience.
 
 ### 🎵 Original Audio
 
-- Preserves original audio
+- Original audio preservation
 - AAC audio encoding
 - H.264 MP4 output
 - Synchronized video output
@@ -128,17 +118,19 @@ The result? A unique retro-terminal-inspired visual experience.
 - Real-time processing feedback
 - Animated loading spinner
 - Elapsed time counter
-- Video preview before conversion
+- Animated progress bar
+- Video preview
 
 </td>
 <td>
 
-### 💎 Modern Interface
+### 💎 Modern UI
 
-- Neon gradient UI
+- Neon gradient design
 - Glassmorphism effects
-- Responsive design
+- Responsive layout
 - Drag & Drop upload
+- Dark futuristic theme
 
 </td>
 </tr>
@@ -146,27 +138,28 @@ The result? A unique retro-terminal-inspired visual experience.
 <tr>
 <td>
 
-### 🖼️ HD Image Portraits
+### 🖼️ HD ASCII Portraits
 
-- JPG, JPEG, PNG & WEBP support
-- Low (140), Medium (200), High (260) detail
+- JPG, JPEG, PNG & WEBP
+- Low, Medium, High detail
 - Tight glyph spacing
 - Edge sharpening
-- HD PNG download
-- Copy or download TXT
+- HD PNG export
+- Copy ASCII text
+- Download TXT
 - Automatic EXIF rotation
 
 </td>
 <td>
 
-### 🎯 Smart Auto-Detection
+### 🎯 Smart Detection
 
-- Separate Video & Image tabs
-- Automatic file type detection
+- Video and Image tabs
+- Automatic file detection
 - Live thumbnail preview
-- File size and duration preview
-- Image resolution preview
-- Vibrant HSV color enhancement
+- File size preview
+- Duration and resolution preview
+- HSV color enhancement
 
 </td>
 </tr>
@@ -197,30 +190,13 @@ The result? A unique retro-terminal-inspired visual experience.
 
 ---
 
-## 🛠️ Tech Stack
+## ⚙️ HOW IT WORKS
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,flask,opencv,html,css,js&theme=dark" />
-
-<br/><br/>
-
-| Technology | Purpose |
-|:---|:---|
-| Python 3 | Core processing |
-| Flask | Backend API |
-| OpenCV | Video frame processing |
-| NumPy | Vectorized operations |
-| Pillow | ASCII glyph rendering |
-| FFmpeg | Video and audio encoding |
-| HTML5 / CSS3 | Frontend interface |
-| JavaScript | Interactive UI |
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=1700&pause=500&color=00F5A0&center=true&vCenter=true&width=650&height=45&lines=01.+UPLOAD+YOUR+MEDIA;02.+SELECT+YOUR+ASCII+STYLE;03.+PROCESS+EVERY+FRAME;04.+GENERATE+ASCII+ARTWORK;05.+DOWNLOAD+YOUR+RESULT" alt="Animated Workflow"/>
 
 </div>
-
----
-
-## ⚙️ How It Works
 
 ```mermaid
 flowchart TD
@@ -240,7 +216,7 @@ flowchart TD
     I --> J["🎵 Merge Original Audio"]
     J --> K["📥 Download ASCII MP4"]
 
-    B -->|"Image"| L["📐 EXIF Fix & Resize"]
+    B -->|"Image"| L["📐 EXIF Rotation & Resize"]
     L --> M["✨ Sharpen & Enhance Contrast"]
     M --> N["🔠 Generate ASCII Portrait"]
     N --> O["📥 Download PNG / TXT"]
@@ -248,7 +224,29 @@ flowchart TD
 
 ---
 
-## 📦 Project Structure
+## 🛠️ TECHNOLOGY STACK
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,flask,html,css,js&theme=dark" alt="Technology Stack"/>
+
+</div>
+
+| Technology | Purpose |
+|:---|:---|
+| Python 3 | Core processing |
+| Flask | Backend API |
+| OpenCV | Video and image processing |
+| NumPy | Vectorized operations |
+| Pillow | ASCII glyph rendering |
+| FFmpeg | Video and audio encoding |
+| HTML5 | Application structure |
+| CSS3 | Styling and animations |
+| JavaScript | Interactive UI |
+
+---
+
+## 📦 PROJECT STRUCTURE
 
 ```text
 ascii-video-creater/
@@ -264,8 +262,7 @@ ascii-video-creater/
 ├── static/
 │   ├── style.css
 │   ├── script.js
-│   ├── bg.jpg
-│   └── demo.gif
+│   └── bg.jpg
 │
 ├── uploads/
 └── outputs/
@@ -273,7 +270,7 @@ ascii-video-creater/
 
 ---
 
-## 💻 Installation & Setup
+## 💻 INSTALLATION & SETUP
 
 ### 1. Clone Repository
 
@@ -289,7 +286,9 @@ cd ascii-video-creater
 python -m venv venv
 ```
 
-**Windows (PowerShell):**
+### 3. Activate Environment
+
+**Windows PowerShell:**
 
 ```powershell
 venv\Scripts\Activate.ps1
@@ -301,19 +300,19 @@ venv\Scripts\Activate.ps1
 source venv/bin/activate
 ```
 
-### 3. Install Dependencies
+### 4. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Start Application
+### 5. Start Application
 
 ```bash
 python app.py
 ```
 
-### 5. Open Browser
+### 6. Open Browser
 
 ```text
 http://127.0.0.1:5000
@@ -321,33 +320,39 @@ http://127.0.0.1:5000
 
 ---
 
-## 🎮 How to Use
+## 🎮 HOW TO USE
 
 ### 🎬 Video to ASCII
 
-1. Select the **Video to ASCII** tab.
-2. Upload or drag and drop a supported video.
-3. Preview the thumbnail, size and duration.
-4. Select Black & White or Color mode.
-5. Click **Convert to ASCII**.
-6. Preview and download your ASCII MP4.
+1. Open the application.
+2. Select Video to ASCII.
+3. Upload or drag and drop your video.
+4. Preview the selected video.
+5. Select Black & White or Full Color.
+6. Click **Convert to ASCII**.
+7. Wait for processing.
+8. Preview and download your ASCII MP4.
 
-### 🖼️ Image Portrait to ASCII
+### 🖼️ Image to ASCII Portrait
 
-1. Select the **Image Portrait** tab.
-2. Upload a JPG, PNG or WEBP image.
-3. Preview the photo and resolution.
-4. Choose Black & White or Color mode.
-5. Select your preferred portrait detail:
-   - Low: 140 columns
-   - Medium: 200 columns
-   - High: 260 columns
+1. Select Image Portrait.
+2. Upload JPG, JPEG, PNG or WEBP.
+3. Preview your photograph.
+4. Choose Black & White or Full Color.
+5. Select portrait detail:
+
+| Level | Character Width |
+|:---|---:|
+| Low | 140 |
+| Medium | 200 |
+| High | 260 |
+
 6. Click **Create ASCII Portrait**.
 7. Download HD PNG, copy ASCII text or download TXT.
 
 ---
 
-## 📏 Supported Formats & Limits
+## 📏 SUPPORTED FORMATS & LIMITS
 
 | Configuration | Supported Value |
 |:---|:---|
@@ -355,38 +360,38 @@ http://127.0.0.1:5000
 | Image formats | JPG, JPEG, PNG, WEBP |
 | Maximum video duration | 30 seconds |
 | Maximum upload size | 50 MB |
-| Output video | H.264 MP4 |
-| Video audio | AAC |
-| Output image | HD PNG |
+| Video output | H.264 MP4 |
+| Audio output | AAC |
+| Image output | PNG |
 | Text output | TXT |
 | Video character width | 140 columns |
-| Portrait detail presets | 140 / 200 / 260 |
+| Portrait detail | 140 / 200 / 260 |
 
 ---
 
-## 🖥️ CLI Usage
+## 🖥️ CLI USAGE
 
-Convert videos and images directly from your terminal.
+Convert videos and images directly through your terminal.
 
-### Video — Black & White
+**Video — Black & White**
 
 ```bash
 python ascii_video.py input.mp4 output_bw.mp4
 ```
 
-### Video — Full Color
+**Video — Full Color**
 
 ```bash
 python ascii_video.py --color input.mp4 output_color.mp4
 ```
 
-### Image — Black & White
+**Image — Black & White**
 
 ```bash
 python ascii_video.py portrait.jpg portrait_bw.png
 ```
 
-### Image — Full Color
+**Image — Full Color**
 
 ```bash
 python ascii_video.py --color portrait.jpg portrait_color.png
@@ -394,27 +399,22 @@ python ascii_video.py --color portrait.jpg portrait_color.png
 
 ---
 
-## 🔐 Privacy & Storage
+## 🔐 PRIVACY & STORAGE
 
 - No database required.
 - No external cloud storage.
 - Uploaded source files are deleted after processing.
-- Generated MP4, PNG and TXT files are automatically cleaned up after one hour when a conversion request triggers cleanup.
+- Generated MP4, PNG and TXT files are temporary.
+- Outputs older than one hour are cleaned up when the next conversion request triggers cleanup.
 - Temporary directories are excluded from Git.
 
 ---
 
-## 🌐 Deployment
+## 🌐 DEPLOYMENT
 
-This project requires a Python-compatible server environment.
+This application requires a Python-compatible hosting environment.
 
-### Supported Deployment Platforms
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=render,railway,aws,docker&theme=dark" />
-
-</div>
+**Recommended Platforms**
 
 - Render
 - Railway
@@ -423,39 +423,38 @@ This project requires a Python-compatible server environment.
 
 ### Production Server
 
-Use Gunicorn instead of Flask's development server.
-
 ```bash
 pip install gunicorn
 
 gunicorn -w 2 --timeout 180 app:app
 ```
 
-**Note:** Free cloud instances may sleep during inactivity. Temporary files on ephemeral storage may also disappear after a restart.
+**Note:** Free cloud instances may sleep during inactivity. Temporary files on ephemeral storage may disappear after a restart.
 
 ---
 
-## 🗺️ Roadmap
+## 🗺️ PROJECT ROADMAP
 
-- [x] Black & White ASCII video
-- [x] Full Color ASCII video
-- [x] Original audio preservation
-- [x] Browser-based video upload
-- [x] Image to ASCII portraits
-- [x] PNG and TXT export
-- [x] Multiple portrait detail levels
-- [ ] More character styles and fonts
-- [ ] Additional image export options
-- [ ] Batch image conversion
-- [ ] Advanced video customization
+- [x] Black & White ASCII Video
+- [x] Full Color ASCII Video
+- [x] Original Audio Preservation
+- [x] Browser-based Video Upload
+- [x] Image to ASCII Portrait
+- [x] PNG Export
+- [x] TXT Export
+- [x] Multiple Portrait Detail Levels
+- [ ] More Character Styles
+- [ ] Batch Image Conversion
+- [ ] Advanced Video Customization
+- [ ] Additional Export Options
 
 ---
 
-## 👨‍💻 About the Developer
+## 👨‍💻 DEVELOPER
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F5A0,100:8A2BE2&height=3&section=header" width="100%" alt=""/>
 
 ### Abhishek Kushwaha
 
@@ -463,21 +462,26 @@ gunicorn -w 2 --timeout 180 app:app
 
 Building creative tools with Python and modern web technologies.
 
+<br/>
+
 <a href="https://github.com/Abhi-web">
-<img src="https://img.shields.io/badge/GitHub-Abhi--web-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-Abhi--web-181717?style=for-the-badge&logo=github" alt="GitHub Profile"/>
 </a>
 
 <br/><br/>
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=800&color=00F5A0&center=true&vCenter=true&width=500&height=45&lines=BUILDING+SOMETHING+CREATIVE;TURNING+IDEAS+INTO+REALITY;THANKS+FOR+VISITING!" alt="Developer Animation"/>
+
+<br/><br/>
+
 <a href="https://ascii-video-creater.onrender.com">
-<img src="https://img.shields.io/badge/🚀_TRY_THE_LIVE_DEMO-00F5A0?style=for-the-badge&labelColor=101010"/>
+<img src="https://img.shields.io/badge/🚀_TRY_LIVE_APPLICATION-00F5A0?style=for-the-badge&labelColor=101010" alt="Live Application"/>
 </a>
 
 <br/><br/>
 
 **⭐ If you like this project, don't forget to give it a star!**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,50:00C9FF,100:8A2BE2&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,50:00C9FF,100:8A2BE2&height=120&section=footer" width="100%" alt="Footer"/>
 
 </div>
-
