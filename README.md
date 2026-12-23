@@ -1,11 +1,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,50:00C9FF,100:8A2BE2&height=220&section=header&text=ASCII%20VIDEO&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Turn%20Videos%20Into%20Living%20ASCII%20Art&descAlignY=60&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,50:00C9FF,100:8A2BE2&height=220&section=header&text=ASCII%20VIDEO&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Turn%20Videos%20%26%20Photos%20Into%20Living%20ASCII%20Art&descAlignY=60&animation=fadeIn" width="100%" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F5A0&center=true&vCenter=true&width=650&lines=Transform+Videos+Into+ASCII+Art;Black+%26+White+%7C+Full+Color;Original+Audio+Preserved;Powered+By+Python+%26+FFmpeg" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F5A0&center=true&vCenter=true&width=650&lines=Transform+Videos+%26+Photos+Into+ASCII+Art;HD+ASCII+Portrait+Generator+(PNG+%2B+TXT);Black+%26+White+%7C+Full+Color;Original+Audio+Preserved;Powered+By+Python+%26+FFmpeg" />
 
 <br/>
 
@@ -21,10 +21,10 @@
 
 <br/><br/>
 
-**A powerful browser-based ASCII video converter.**
+**A powerful browser-based ASCII video & image portrait converter.**
 
-Convert ordinary videos into beautiful animated ASCII art in
-**Black & White or Full Color**, while preserving original audio.
+Convert ordinary videos and photos into crisp, high-clarity ASCII art in
+**Black & White or Full Color**, with original audio preserved for videos and downloadable **PNG + copyable TXT** for portraits.
 
 <br/>
 
@@ -115,6 +115,27 @@ The result? A unique retro-terminal-inspired video experience.
 <tr>
 <td>
 
+### 🖼️ HD Image Portraits
+- Convert JPG, JPEG, PNG & WEBP
+- Low (`140`), Medium (`200`), High (`260`) detail
+- Tight glyph spacing & edge sharpening
+- Download HD PNG + copy/download `.txt`
+- Auto EXIF rotation for mobile photos
+
+</td>
+<td>
+
+### 🎯 Smart Auto-Detection
+- Switchable Video & Image tabs
+- Drag & drop auto-detects file type
+- Live thumbnail, size & duration/resolution preview
+- Vibrant HSV color lift on dark backgrounds
+
+</td>
+</tr>
+<tr>
+<td>
+
 ### 🔒 Privacy First
 - Temporary local storage
 - Automatic source cleanup
@@ -165,16 +186,21 @@ The result? A unique retro-terminal-inspired video experience.
 
 ```mermaid
 flowchart TD
-    A["📁 Upload Video"] --> B["🎞️ Extract Frames"]
-    B --> C["🖼️ Resize & Enhance"]
-    C --> D["🔠 Map Pixels to ASCII"]
-    D --> E{"Select Mode"}
-    E --> F["⚫ Black & White"]
-    E --> G["🌈 Full Color"]
-    F --> H["🎬 FFmpeg Encoding"]
-    G --> H
-    H --> I["🎵 Merge Original Audio"]
+    A["📁 Upload Video or Image"] --> B{"File Type?"}
+    B -->|"Video"| C["🎞️ Extract Frames"]
+    C --> D["🖼️ Resize & Enhance (CLAHE)"]
+    D --> E["🔠 Map Pixels to ASCII"]
+    E --> F{"Select Mode"}
+    F -->|"B&W"| G["⚫ Grayscale ASCII"]
+    F -->|"Color"| H["🌈 RGB ASCII"]
+    G --> I["🎬 FFmpeg Encode + Audio"]
+    H --> I
     I --> J["📥 Download ASCII MP4"]
+
+    B -->|"Image"| K["📐 EXIF Fix & Resize"]
+    K --> L["✨ Edge Sharpen & Contrast Stretch"]
+    L --> M["🔠 Tight Portrait ASCII (140/200/260)"]
+    M --> N["📥 Download HD PNG / Copy TXT"]
 ```
 
 </div>
@@ -256,12 +282,20 @@ http://127.0.0.1:5000
 
 ## 🎮 How to Use
 
-1. Upload or drag and drop your video.
-2. Preview the selected video.
-3. Select Black & White or Color mode.
+### 🎬 Video to ASCII
+1. Select the **Video to ASCII** tab (or drag and drop any supported video).
+2. Preview the selected video thumbnail, size, and duration.
+3. Choose **Black & White** or **Color** mode.
 4. Click **Convert to ASCII**.
-5. Wait for the conversion to finish.
-6. Preview and download your ASCII video.
+5. Preview and download your ASCII MP4 (`ascii_bw_video.mp4` or `ascii_color_video.mp4`).
+
+### 🖼️ Image Portrait to ASCII
+1. Select the **Image Portrait** tab (or drag and drop any JPG, PNG, or WEBP photo).
+2. Preview the photo thumbnail and resolution.
+3. Choose **Black & White** or **Color** mode.
+4. Pick a **Portrait Detail** level: **Low (`140`)**, **Medium (`200`)**, or **High (`260`)**.
+5. Click **Create ASCII Portrait**.
+6. Download the HD **PNG**, **Copy ASCII Text**, or download the **`.txt`** file.
 
 ---
 
@@ -269,33 +303,43 @@ http://127.0.0.1:5000
 
 | Configuration | Supported Value |
 |---|---|
-| MP4 | ✅ |
-| MOV | ✅ |
-| AVI | ✅ |
-| MKV | ✅ |
-| WEBM | ✅ |
-| Maximum duration | 30 seconds |
+| Video formats | MP4, MOV, AVI, MKV, WEBM |
+| Image formats | JPG, JPEG, PNG, WEBP |
+| Maximum video duration | 30 seconds |
 | Maximum upload size | 50 MB |
-| Output video | H.264 MP4 |
-| Audio | AAC |
-| Character width | 140 columns |
+| Output video | H.264 MP4 (`yuv420p`) + AAC audio |
+| Output image | Crisp PNG + `.txt` ASCII text |
+| Video character width | 140 columns |
+| Portrait detail presets | 140 (Low), 200 (Medium), 260 (High) |
 
 ---
 
 ## 🖥️ CLI Usage
 
-Convert videos directly from your terminal.
+Convert videos or photos directly from your terminal.
 
-**Black & White:**
+**Video (Black & White):**
 
 ```bash
 python ascii_video.py input.mp4 output_bw.mp4
 ```
 
-**Full Color:**
+**Video (Full Color):**
 
 ```bash
 python ascii_video.py --color input.mp4 output_color.mp4
+```
+
+**Image Portrait (Black & White):**
+
+```bash
+python ascii_video.py portrait.jpg portrait_bw.png
+```
+
+**Image Portrait (Full Color):**
+
+```bash
+python ascii_video.py --color portrait.jpg portrait_color.png
 ```
 
 ---
@@ -304,8 +348,8 @@ python ascii_video.py --color input.mp4 output_color.mp4
 
 - No database required.
 - No external cloud storage.
-- Uploaded source videos are deleted after processing.
-- Converted videos are automatically cleaned up after one hour when a conversion request triggers cleanup.
+- Uploaded source files are deleted immediately after processing.
+- Generated `.mp4`, `.png`, and `.txt` outputs are automatically cleaned up after one hour when a conversion request triggers cleanup.
 - Temporary directories are excluded from Git.
 
 ---
