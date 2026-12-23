@@ -1,13 +1,24 @@
 
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,50:00C9FF,100:8A2BE2&height=220&section=header&text=ASCII%20VIDEO&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Turn%20Videos%20%26%20Photos%20Into%20Living%20ASCII%20Art&descAlignY=60&animation=fadeIn" width="100%" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F5A0&center=true&vCenter=true&width=650&lines=Transform+Videos+%26+Photos+Into+ASCII+Art;HD+ASCII+Portrait+Generator+(PNG+%2B+TXT);Black+%26+White+%7C+Full+Color;Original+Audio+Preserved;Powered+By+Python+%26+FFmpeg" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F5A0&center=true&vCenter=true&width=750&lines=Transform+Videos+%26+Photos+Into+ASCII+Art;HD+ASCII+Portrait+Generator+(PNG+%2B+TXT);Black+%26+White+%7C+Full+Color;Original+Audio+Preserved;Powered+By+Python+%26+FFmpeg" />
 
-<br/>
+<br/><br/>
+
+<a href="https://ascii-video-creater.onrender.com">
+<img src="https://img.shields.io/badge/🚀_LIVE_DEMO-TRY_NOW-00F5A0?style=for-the-badge&labelColor=101010" />
+</a>
+
+<a href="https://github.com/Abhi-web/ascii-video-creater">
+<img src="https://img.shields.io/badge/GITHUB-VIEW_SOURCE-8A2BE2?style=for-the-badge&logo=github&labelColor=101010" />
+</a>
+
+<br/><br/>
 
 <a href="https://github.com/Abhi-web/ascii-video-creater">
 <img src="https://img.shields.io/github/stars/Abhi-web/ascii-video-creater?style=for-the-badge&color=00F5A0&labelColor=101010" />
@@ -15,20 +26,30 @@
 <a href="https://github.com/Abhi-web/ascii-video-creater">
 <img src="https://img.shields.io/github/forks/Abhi-web/ascii-video-creater?style=for-the-badge&color=8A2BE2&labelColor=101010" />
 </a>
-<a href="https://github.com/Abhi-web/ascii-video-creater">
+<a href="https://img.shields.io/github/license/Abhi-web/ascii-video-creater">
 <img src="https://img.shields.io/github/license/Abhi-web/ascii-video-creater?style=for-the-badge&color=00C9FF&labelColor=101010" />
 </a>
 
 <br/><br/>
 
-**A powerful browser-based ASCII video & image portrait converter.**
+### 🌐 LIVE APPLICATION
 
-Convert ordinary videos and photos into crisp, high-clarity ASCII art in
-**Black & White or Full Color**, with original audio preserved for videos and downloadable **PNG + copyable TXT** for portraits.
+<a href="https://ascii-video-creater.onrender.com">
+<strong>https://ascii-video-creater.onrender.com</strong>
+</a>
 
 <br/>
 
-[🚀 Explore Repository](https://github.com/Abhi-web/ascii-video-creater) 
+**A powerful browser-based ASCII video & image portrait converter.**
+
+Convert ordinary videos and photos into crisp, high-clarity ASCII art in
+**Black & White or Full Color**, with original audio preserved for videos and downloadable **PNG + TXT** for portraits.
+
+<br/>
+
+[🚀 Launch Application](https://ascii-video-creater.onrender.com)
+&nbsp; • &nbsp;
+[📂 Explore Repository](https://github.com/Abhi-web/ascii-video-creater)
 &nbsp; • &nbsp;
 [🐛 Report Bug](https://github.com/Abhi-web/ascii-video-creater/issues)
 
@@ -38,11 +59,11 @@ Convert ordinary videos and photos into crisp, high-clarity ASCII art in
 
 ## ✨ What is ASCII Video?
 
-ASCII Video transforms your regular video frames into artistic text-based visuals.
+ASCII Video transforms your regular videos and images into artistic text-based visuals.
 
-Every frame is recreated using carefully selected ASCII characters based on pixel brightness and original RGB colors.
+Every frame or image is recreated using carefully selected ASCII characters based on pixel brightness and original RGB colors.
 
-The result? A unique retro-terminal-inspired video experience.
+The result? A unique retro-terminal-inspired visual experience.
 
 <div align="center">
 
@@ -51,19 +72,23 @@ The result? A unique retro-terminal-inspired video experience.
 | Classic monochrome ASCII | RGB colored characters |
 | Sharp text-based visuals | Original frame colors |
 
+<br/>
+
+**One tool. Two creative experiences.**
+
 </div>
 
 ---
 
-## 🎬 Preview
+## 🎬 Project Preview
 
 <div align="center">
 
-<!-- Replace these with your actual project screenshots/GIFs -->
+<!-- Replace with your actual demo GIF -->
 
-<img src="static/demo.gif" width="90%" alt="ASCII Video Demo" />
+<img src="static/demo.gif" width="95%" alt="ASCII Video and Image Converter Demo"/>
 
-**From normal video to ASCII art — instantly!**
+**From ordinary media to extraordinary ASCII art!**
 
 </div>
 
@@ -76,6 +101,7 @@ The result? A unique retro-terminal-inspired video experience.
 <td width="50%">
 
 ### 🎨 Dual Rendering Modes
+
 - Black & White ASCII
 - Full RGB Color ASCII
 - Custom character mapping
@@ -85,6 +111,7 @@ The result? A unique retro-terminal-inspired video experience.
 <td width="50%">
 
 ### 🎵 Original Audio
+
 - Preserves original audio
 - AAC audio encoding
 - H.264 MP4 output
@@ -92,11 +119,13 @@ The result? A unique retro-terminal-inspired video experience.
 
 </td>
 </tr>
+
 <tr>
 <td>
 
 ### ⚡ Live Processing
-- Real-time progress feedback
+
+- Real-time processing feedback
 - Animated loading spinner
 - Elapsed time counter
 - Video preview before conversion
@@ -105,6 +134,7 @@ The result? A unique retro-terminal-inspired video experience.
 <td>
 
 ### 💎 Modern Interface
+
 - Neon gradient UI
 - Glassmorphism effects
 - Responsive design
@@ -112,31 +142,40 @@ The result? A unique retro-terminal-inspired video experience.
 
 </td>
 </tr>
+
 <tr>
 <td>
 
 ### 🖼️ HD Image Portraits
-- Convert JPG, JPEG, PNG & WEBP
-- Low (`140`), Medium (`200`), High (`260`) detail
-- Tight glyph spacing & edge sharpening
-- Download HD PNG + copy/download `.txt`
-- Auto EXIF rotation for mobile photos
+
+- JPG, JPEG, PNG & WEBP support
+- Low (140), Medium (200), High (260) detail
+- Tight glyph spacing
+- Edge sharpening
+- HD PNG download
+- Copy or download TXT
+- Automatic EXIF rotation
 
 </td>
 <td>
 
 ### 🎯 Smart Auto-Detection
-- Switchable Video & Image tabs
-- Drag & drop auto-detects file type
-- Live thumbnail, size & duration/resolution preview
-- Vibrant HSV color lift on dark backgrounds
+
+- Separate Video & Image tabs
+- Automatic file type detection
+- Live thumbnail preview
+- File size and duration preview
+- Image resolution preview
+- Vibrant HSV color enhancement
 
 </td>
 </tr>
+
 <tr>
 <td>
 
 ### 🔒 Privacy First
+
 - Temporary local storage
 - Automatic source cleanup
 - Output expiration
@@ -146,6 +185,7 @@ The result? A unique retro-terminal-inspired video experience.
 <td>
 
 ### 💻 CLI Support
+
 - Terminal-based conversion
 - Python-powered processing
 - Configurable parameters
@@ -182,28 +222,29 @@ The result? A unique retro-terminal-inspired video experience.
 
 ## ⚙️ How It Works
 
-<div align="center">
-
 ```mermaid
 flowchart TD
     A["📁 Upload Video or Image"] --> B{"File Type?"}
+
     B -->|"Video"| C["🎞️ Extract Frames"]
-    C --> D["🖼️ Resize & Enhance (CLAHE)"]
+    C --> D["🖼️ Resize & Enhance"]
     D --> E["🔠 Map Pixels to ASCII"]
     E --> F{"Select Mode"}
+
     F -->|"B&W"| G["⚫ Grayscale ASCII"]
     F -->|"Color"| H["🌈 RGB ASCII"]
-    G --> I["🎬 FFmpeg Encode + Audio"]
+
+    G --> I["🎬 FFmpeg Encoding"]
     H --> I
-    I --> J["📥 Download ASCII MP4"]
 
-    B -->|"Image"| K["📐 EXIF Fix & Resize"]
-    K --> L["✨ Edge Sharpen & Contrast Stretch"]
-    L --> M["🔠 Tight Portrait ASCII (140/200/260)"]
-    M --> N["📥 Download HD PNG / Copy TXT"]
+    I --> J["🎵 Merge Original Audio"]
+    J --> K["📥 Download ASCII MP4"]
+
+    B -->|"Image"| L["📐 EXIF Fix & Resize"]
+    L --> M["✨ Sharpen & Enhance Contrast"]
+    M --> N["🔠 Generate ASCII Portrait"]
+    N --> O["📥 Download PNG / TXT"]
 ```
-
-</div>
 
 ---
 
@@ -248,7 +289,7 @@ cd ascii-video-creater
 python -m venv venv
 ```
 
-**Windows:**
+**Windows (PowerShell):**
 
 ```powershell
 venv\Scripts\Activate.ps1
@@ -283,60 +324,69 @@ http://127.0.0.1:5000
 ## 🎮 How to Use
 
 ### 🎬 Video to ASCII
-1. Select the **Video to ASCII** tab (or drag and drop any supported video).
-2. Preview the selected video thumbnail, size, and duration.
-3. Choose **Black & White** or **Color** mode.
-4. Click **Convert to ASCII**.
-5. Preview and download your ASCII MP4 (`ascii_bw_video.mp4` or `ascii_color_video.mp4`).
+
+1. Select the **Video to ASCII** tab.
+2. Upload or drag and drop a supported video.
+3. Preview the thumbnail, size and duration.
+4. Select Black & White or Color mode.
+5. Click **Convert to ASCII**.
+6. Preview and download your ASCII MP4.
 
 ### 🖼️ Image Portrait to ASCII
-1. Select the **Image Portrait** tab (or drag and drop any JPG, PNG, or WEBP photo).
-2. Preview the photo thumbnail and resolution.
-3. Choose **Black & White** or **Color** mode.
-4. Pick a **Portrait Detail** level: **Low (`140`)**, **Medium (`200`)**, or **High (`260`)**.
-5. Click **Create ASCII Portrait**.
-6. Download the HD **PNG**, **Copy ASCII Text**, or download the **`.txt`** file.
+
+1. Select the **Image Portrait** tab.
+2. Upload a JPG, PNG or WEBP image.
+3. Preview the photo and resolution.
+4. Choose Black & White or Color mode.
+5. Select your preferred portrait detail:
+   - Low: 140 columns
+   - Medium: 200 columns
+   - High: 260 columns
+6. Click **Create ASCII Portrait**.
+7. Download HD PNG, copy ASCII text or download TXT.
 
 ---
 
 ## 📏 Supported Formats & Limits
 
 | Configuration | Supported Value |
-|---|---|
+|:---|:---|
 | Video formats | MP4, MOV, AVI, MKV, WEBM |
 | Image formats | JPG, JPEG, PNG, WEBP |
 | Maximum video duration | 30 seconds |
 | Maximum upload size | 50 MB |
-| Output video | H.264 MP4 (`yuv420p`) + AAC audio |
-| Output image | Crisp PNG + `.txt` ASCII text |
+| Output video | H.264 MP4 |
+| Video audio | AAC |
+| Output image | HD PNG |
+| Text output | TXT |
 | Video character width | 140 columns |
-| Portrait detail presets | 140 (Low), 200 (Medium), 260 (High) |
+| Portrait detail presets | 140 / 200 / 260 |
 
 ---
 
 ## 🖥️ CLI Usage
 
-Convert videos or photos directly from your terminal.
+Convert videos and images directly from your terminal.
 
-**Video (Black & White):**
+### Video — Black & White
 
 ```bash
 python ascii_video.py input.mp4 output_bw.mp4
 ```
 
-**Video (Full Color):**
+### Video — Full Color
 
 ```bash
 python ascii_video.py --color input.mp4 output_color.mp4
 ```
 
-**Image Portrait (Black & White):**
+### Image — Black & White
 
 ```bash
 python ascii_video.py portrait.jpg portrait_bw.png
 ```
 
-**Image Portrait (Full Color):**
+### Image — Full Color
 
 ```bash
 python ascii_video.py --color portrait.jpg portrait_color.png
@@ -348,24 +398,32 @@ python ascii_video.py --color portrait.jpg portrait_color.png
 
 - No database required.
 - No external cloud storage.
-- Uploaded source files are deleted immediately after processing.
-- Generated `.mp4`, `.png`, and `.txt` outputs are automatically cleaned up after one hour when a conversion request triggers cleanup.
+- Uploaded source files are deleted after processing.
+- Generated MP4, PNG and TXT files are automatically cleaned up after one hour when a conversion request triggers cleanup.
 - Temporary directories are excluded from Git.
 
 ---
 
 ## 🌐 Deployment
 
-This project requires a Python-compatible server.
+This project requires a Python-compatible server environment.
 
-Recommended platforms:
+### Supported Deployment Platforms
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=render,railway,aws,docker&theme=dark" />
+
+</div>
 
 - Render
 - Railway
 - Hugging Face Spaces
 - VPS
 
-For production, use Gunicorn instead of Flask's development server.
+### Production Server
+
+Use Gunicorn instead of Flask's development server.
 
 ```bash
 pip install gunicorn
@@ -373,9 +431,27 @@ pip install gunicorn
 gunicorn -w 2 --timeout 180 app:app
 ```
 
+**Note:** Free cloud instances may sleep during inactivity. Temporary files on ephemeral storage may also disappear after a restart.
+
 ---
 
-## 👨‍💻 Author
+## 🗺️ Roadmap
+
+- [x] Black & White ASCII video
+- [x] Full Color ASCII video
+- [x] Original audio preservation
+- [x] Browser-based video upload
+- [x] Image to ASCII portraits
+- [x] PNG and TXT export
+- [x] Multiple portrait detail levels
+- [ ] More character styles and fonts
+- [ ] Additional image export options
+- [ ] Batch image conversion
+- [ ] Advanced video customization
+
+---
+
+## 👨‍💻 About the Developer
 
 <div align="center">
 
@@ -388,7 +464,13 @@ gunicorn -w 2 --timeout 180 app:app
 Building creative tools with Python and modern web technologies.
 
 <a href="https://github.com/Abhi-web">
-<img src="https://img.shields.io/badge/GitHub-Abhi--web-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-Abhi--web-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<br/><br/>
+
+<a href="https://ascii-video-creater.onrender.com">
+<img src="https://img.shields.io/badge/🚀_TRY_THE_LIVE_DEMO-00F5A0?style=for-the-badge&labelColor=101010"/>
 </a>
 
 <br/><br/>
@@ -398,3 +480,4 @@ Building creative tools with Python and modern web technologies.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,50:00C9FF,100:8A2BE2&height=120&section=footer" width="100%"/>
 
 </div>
+
